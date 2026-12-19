@@ -27,6 +27,9 @@ Read the disc, browse its cars, see each one exactly as RVGL will draw it, expor
 
 </div>
 
+> [!IMPORTANT]
+> **RVGL Car Importer is deprecated: it is now part of [RVGL Importer](https://github.com/6up3r/rvgl-importer-releases)**, one app for cars and tracks, with a redesigned window. This app gets no more games: 0.450 is its last version that converts, and its last update, 0.451, only shows a notice that points to RVGL Importer and closes. **[Download RVGL Importer](https://github.com/6up3r/rvgl-importer-releases#download)**, then delete this app: RVGL Importer picks up your settings and still recognises the cars you exported.
+
 ## 🆕 New in v0.450
 
 <b>Three new games</b>: Test Drive 6 and NASCAR Rumble on PlayStation, F1 2000 - Championship Edition on PlayStation 2. Thirty games in all, over 1,350 cars in over 2,400 versions.
@@ -285,7 +288,7 @@ Thirty games: Gran Turismo 2 and the twenty-nine added since the first release.
 
 On Gran Turismo, Colin McRae Rally, Colin McRae Rally 2.0, the two V-Rally games and the five Need for Speed games, each car's top speed and acceleration in RVGL follow the real car's published top speed and 0-100 km/h, laid over RVGL's own cars so its rating follows the real car (Gran Turismo 2 takes them from the game instead, the two Rollcage games from each car's runs in the game), and in RVGL's races the car holds the road like RVGL's own cars of its class. The cars of Gran Turismo, the two Colin McRae Rally games and the first three Need for Speed games have round tyres around the game's own rims, and the RC antenna option mounts RVGL's own on them. Every car of the fourteen games added up to Need for Speed: Porsche Unleashed is marked **Verified**; the cars of the twelve games from Destruction Derby to TOCA World Touring Cars are **Verified** too, each driving with the top speed and acceleration of its own runs in the game (on a few TOCA 2 cars, the real car's) laid over RVGL's own cars of its class. So is every car of the three newest: Test Drive 6's follow the real car, NASCAR Rumble's their figures and runs in the game, F1 2000's the real car's top speed and the team's pace in the game.
 
-More games are to come.
+More games come to [RVGL Importer](https://github.com/6up3r/rvgl-importer-releases).
 
 <p align="center"><img src="media/overview.png" alt="The app's window on Gran Turismo's Supra RZ: the car list, the viewer, the car's sheet, RVGL's box and the export; under it one car from each of the thirty games, named by game: Gran Turismo 2, Gran Turismo, Colin McRae Rally, Colin McRae Rally 2.0, The Need for Speed, Need for Speed II, Need for Speed III: Hot Pursuit, RC Revenge, RC Revenge Pro, Need for Speed: V-Rally, Need for Speed: V-Rally 2, Rollcage, Rollcage Stage II, Need for Speed: High Stakes, Need for Speed: Porsche Unleashed, Destruction Derby, Destruction Derby 2, TOCA Touring Car Championship, Destruction Derby Raw, Driver, TOCA 2 Touring Cars, Ridge Racer, Ridge Racer High Spec Ver., Ridge Racer Revolution, Driver 2, R4: Ridge Racer Type 4, TOCA World Touring Cars, Test Drive 6, F1 2000, NASCAR Rumble" width="900"></p>
 
@@ -324,34 +327,9 @@ More games are to come.
 
 ## 📦 Download
 
-No installer and nothing else to install: download the one file for your system and run it. Every file is in the [latest release](https://github.com/6up3r/rvgl-car-importer-releases/releases/latest).
+RVGL Car Importer is no longer developed. Download **[RVGL Importer](https://github.com/6up3r/rvgl-importer-releases#download)**: it reads the same discs and converts every car as this app did.
 
-| Your system | Download | First start |
-| --- | --- | --- |
-| **Windows 11**, or Windows 10 LTSC/Enterprise, 64-bit | [**win-x64.exe**](https://github.com/6up3r/rvgl-car-importer-releases/releases/latest/download/rvgl-car-importer-win-x64.exe) | If SmartScreen shows «Windows protected your PC», click **More info**, then **Run anyway** |
-| **Windows 10 LTSC/Enterprise**, 32-bit | [**win-x86.exe**](https://github.com/6up3r/rvgl-car-importer-releases/releases/latest/download/rvgl-car-importer-win-x86.exe) | The same |
-| **Windows 11 on ARM** | [**win-arm64.exe**](https://github.com/6up3r/rvgl-car-importer-releases/releases/latest/download/rvgl-car-importer-win-arm64.exe) | The same |
-| **Linux**, x64 | [**linux-x64.AppImage**](https://github.com/6up3r/rvgl-car-importer-releases/releases/latest/download/rvgl-car-importer-linux-x64.AppImage) | Make it executable (`chmod +x`), then run it |
-| **macOS 14+**, Apple Silicon | [**osx-arm64.zip**](https://github.com/6up3r/rvgl-car-importer-releases/releases/latest/download/rvgl-car-importer-osx-arm64.zip) | Unzip and open `RVGL Car Importer.app`. The app is not notarized, so macOS blocks it once: go to System Settings > Privacy & Security and click **Open Anyway** |
-| **macOS 14+**, Intel | [**osx-x64.zip**](https://github.com/6up3r/rvgl-car-importer-releases/releases/latest/download/rvgl-car-importer-osx-x64.zip) | The same |
-
-<details>
-<summary><b>Not sure which file you need?</b></summary>
-<br>
-
-- **Windows**: Settings > System > About, «System type». «64-bit operating system, x64-based processor» takes `win-x64`, «32-bit operating system» `win-x86`, «ARM-based processor» `win-arm64`.
-- **macOS**: Apple menu > About This Mac. «Chip: Apple M…» takes `osx-arm64`, «Processor: Intel» takes `osx-x64`.
-</details>
-
-<details>
-<summary><b>What Linux needs</b></summary>
-<br>
-
-The libraries .NET lists for self-contained apps, which desktop distributions usually have already: `libc6`, `libgcc-s1`, `libstdc++6`, `libssl3`, `ca-certificates`, `tzdata`, `zlib1g`, `libgssapi-krb5-2`. Then X11 for the window and FUSE to mount the AppImage. Without FUSE, start it with `--appimage-extract-and-run`.
-</details>
-
-> [!TIP]
-> The app updates itself: at start and from **File > Check for updates...** it looks for a newer release here, and after an update it shows once what is new (**? > What's new...** at any time). It installs a file only if its SHA-256 is listed in the release's `release.json`, signed with the authors' key (`release.json.sig`).
+The old versions stay under [Releases](https://github.com/6up3r/rvgl-car-importer-releases/releases): [v0.450](https://github.com/6up3r/rvgl-car-importer-releases/releases/tag/v0.450) is the last that converts; the latest, v0.451, is the notice alone, and it is what an installed copy gets when it updates itself.
 
 ## 🛠️ Reporting a problem
 
@@ -450,5 +428,5 @@ Into the <code>cars</code> folder you choose under <b>Export</b>, usually the on
 
 <div align="center">
 <br>
-<sub>Made by <b>6Up3r</b> · a beta version: more games to come</sub>
+<sub>Made by <b>6Up3r</b> · deprecated, continued as <a href="https://github.com/6up3r/rvgl-importer-releases">RVGL Importer</a></sub>
 </div>
